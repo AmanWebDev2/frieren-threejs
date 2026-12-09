@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#537787"><meta name="description" content="An interactive painted alpine trail through high meadows and mountain passes."><title>Beyond the Mountains</title>
+<link rel="icon" href="data:,"></head><body>
+<main id="mountains" aria-label="Beyond the Mountains">
+<div id="landscape" aria-label="Interactive alpine landscape"></div>
+<div class="controls"><a class="return" href="./">‹ &nbsp; Woodland House</a>
+<div class="title"><p>Scene 02</p><h1>Beyond the Mountains</h1></div>
+<footer><div class="transport"><button id="play" aria-label="Pause motion" title="Pause motion (Space)">Ⅱ</button><button id="walk" aria-pressed="false">Walk</button></div>
+<nav aria-label="Mountain viewpoints"><button data-view="0" aria-pressed="true">Ridge trail</button><button data-view="1" aria-pressed="false">Valley overlook</button><button data-view="2" aria-pressed="false">High pass</button></nav>
+<span id="hint">Drag to orbit · Scroll to zoom</span></footer>
+<div id="pad" aria-label="Walking directions" hidden><button data-key="KeyW" aria-label="Walk forward">↑</button><button data-key="KeyA" aria-label="Walk left">←</button><button data-key="KeyS" aria-label="Walk backward">↓</button><button data-key="KeyD" aria-label="Walk right">→</button></div>
+</div><div id="loading" role="status">Opening the mountain trail…</div><div id="problem" role="alert" hidden></div></main>
+<script type="module" src="/src/mountains/main.js"></script></body></html>

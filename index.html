@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#294b38"/>
+  <meta name="description" content="A woodland cottage brought to life in Three.js, with a slate roof, flower-filled garden, and sunlit trees."/>
+  <title>The Woodland House</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='m8 30 24-22 24 22v26H8Z' fill='%23e5dfbf'/%3E%3Cpath d='m4 30 28-25 28 25M32 8v48M8 32h48M8 45h48' stroke='%23776446' stroke-width='4' fill='none'/%3E%3C/svg%3E"/>
+</head>
+<body>
+<main id="experience" aria-label="A sunlit woodland cottage in a forest">
+  <div id="viewport" role="img" aria-label="A three-dimensional cream and timber cottage with an ivy-covered slate roof, a leaning ladder, flowers, tall trees, and soft sunlight. Drag to look around; scroll to zoom."></div>
+  <div id="loader" aria-live="polite"><span class="loader-leaf">❧</span><span>A little further into the woods</span><div class="loader-line"></div></div>
+  <div class="interface" id="interface">
+    <a class="mountain-link" href="./mountains.html">Beyond the Mountains &nbsp;›</a>
+    <section class="scene-title"><h1 id="scene-name">The woodland house</h1></section>
+    <div class="gesture-hint">DRAG TO WANDER <span>·</span> SCROLL TO MOVE CLOSER</div>
+    <footer>
+      <div class="playback"><button id="play" class="icon-button" aria-label="Pause the scene" title="Pause (Space)"><svg class="pause-icon" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg><svg class="play-icon" viewBox="0 0 24 24"><path d="m9 5 10 7-10 7Z"/></svg></button><div class="playback-info"><span id="playback-label">A SLOW AFTERNOON</span><div class="progress-track"><span id="progress"></span></div></div><span id="elapsed">00:00</span></div>
+      <div class="view-controls" role="group" aria-label="Camera view"><button class="view active" data-view="0" aria-pressed="true"><span>01</span> The picture</button><button class="view" data-view="1" aria-pressed="false"><span>02</span> The garden</button><button class="view" data-view="2" aria-pressed="false"><span>03</span> By the door</button></div>
+      <div class="tools"><button id="sound" class="icon-button" aria-label="Enable forest breeze" aria-pressed="false" title="Forest breeze"><svg viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6l-5 4Z"/><path class="sound-on" d="M16 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14"/><path class="sound-off" d="m16 9 6 6m0-6-6 6"/></svg></button><button id="capture" class="icon-button" aria-label="Save a photograph" title="Save a photograph"><svg viewBox="0 0 24 24"><path d="M3 7h5l2-3h4l2 3h5v13H3Z"/><circle cx="12" cy="13" r="4"/></svg></button><button id="fullscreen" class="icon-button" aria-label="Enter fullscreen" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button><button id="hide" class="icon-button" aria-label="Hide interface" title="Hide interface (H)"><svg viewBox="0 0 24 24"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+    </footer>
+  </div>
+  <button id="restore" aria-label="Show interface">Show interface <kbd>H</kbd></button><div id="toast" role="status"></div>
+  <div id="error" hidden><h2>The woods are out of reach.</h2><p>This scene needs a browser with WebGL 2 enabled.</p><button onclick="location.reload()">Try again</button></div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
